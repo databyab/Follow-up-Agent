@@ -53,6 +53,8 @@ Open http://127.0.0.1:8000. Use one process without reload. Create .env only onc
 
 ## Code walkthrough
 
+[System design and workflow diagrams](docs/Design.md)
+
 | Location | Responsibility |
 |---|---|
 | app/main.py and app/config.py | Start and stop one background worker, load settings and serve local assets |
