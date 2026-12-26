@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receivables · Follow-up desk</title>
+<link rel="stylesheet" href="/static/styles.css">
+<main>
+<header><div><small>ACCOUNTS RECEIVABLE</small><h1>Follow-up desk</h1></div><div id="status"></div></header>
+<nav><button id="all" onclick="tab('all')">All invoices</button><button id="attention" onclick="tab('attention')">Needs attention</button><button id="history" onclick="tab('history')">Activity</button><input id="query" placeholder="Search customer or invoice" oninput="render()"></nav>
+<div class="bar"><small id="summary"></small><div id="demo" hidden><button onclick="run('Advance')">+1 playbook day</button> <button onclick="run('Tomorrow')">+1 calendar day</button></div></div>
+<div id="body"></div>
+<dialog id="panel"><div class="bar"><b id="title"></b><button onclick="el('panel').close()">Close panel</button></div>
+<div id="detail"></div>
+<div id="inject"><hr><label>Simulate a reply in this thread<select id="samples" onchange="el('reply').value=this.value"></select></label>
+<textarea id="reply" rows="3" placeholder="Type a customer reply"></textarea><button onclick="run('Reply')">Process reply</button></div>
+<h3>Invoice history</h3><div id="timeline"></div></dialog>
+</main>
+<script src="/static/app.js"></script></html>

@@ -1,0 +1,166 @@
+[
+  {
+    "case": 1,
+    "intent": "promise"
+  },
+  {
+    "case": 2,
+    "intent": "review"
+  },
+  {
+    "case": 3,
+    "intent": "dispute"
+  },
+  {
+    "case": 4,
+    "intent": "claim"
+  },
+  {
+    "case": 5,
+    "intent": "claim"
+  },
+  {
+    "case": 6,
+    "intent": "other"
+  },
+  {
+    "case": 7,
+    "intent": "dispute"
+  },
+  {
+    "case": 8,
+    "intent": "review"
+  },
+  {
+    "case": 9,
+    "intent": "other"
+  },
+  {
+    "case": 10,
+    "intent": "other"
+  },
+  {
+    "case": 11,
+    "intent": "review"
+  },
+  {
+    "case": 12,
+    "intent": "claim"
+  },
+  {
+    "case": 13,
+    "intent": "dispute"
+  },
+  {
+    "case": 14,
+    "intent": "promise"
+  },
+  {
+    "case": 15,
+    "intent": "review"
+  },
+  {
+    "case": 16,
+    "intent": "dispute"
+  },
+  {
+    "case": 17,
+    "intent": "review"
+  },
+  {
+    "case": 18,
+    "intent": "other"
+  },
+  {
+    "case": 19,
+    "intent": "review"
+  },
+  {
+    "case": 20,
+    "intent": "review"
+  },
+  {
+    "case": 21,
+    "intent": "review"
+  },
+  {
+    "case": 22,
+    "intent": "review"
+  },
+  {
+    "case": 23,
+    "intent": "dispute"
+  },
+  {
+    "case": 24,
+    "intent": "claim"
+  },
+  {
+    "case": 25,
+    "intent": "other"
+  },
+  {
+    "case": 26,
+    "intent": "review"
+  },
+  {
+    "case": 27,
+    "intent": "other"
+  },
+  {
+    "case": 28,
+    "intent": "claim"
+  },
+  {
+    "case": 29,
+    "intent": "other"
+  },
+  {
+    "case": 30,
+    "intent": "claim"
+  },
+  {
+    "case": 31,
+    "intent": "promise"
+  },
+  {
+    "case": 32,
+    "intent": "review"
+  },
+  {
+    "case": 33,
+    "intent": "dispute"
+  },
+  {
+    "case": 34,
+    "intent": "other"
+  },
+  {
+    "case": 35,
+    "intent": "other"
+  },
+  {
+    "case": 36,
+    "intent": "promise"
+  },
+  {
+    "case": 37,
+    "intent": "dispute"
+  },
+  {
+    "case": 38,
+    "intent": "review"
+  },
+  {
+    "case": 39,
+    "intent": "claim"
+  },
+  {
+    "case": 40,
+    "intent": "review"
+  },
+  {
+    "case": 41,
+    "intent": "review"
+  }
+]
