@@ -2,3 +2,6 @@
 *.db*
 __pycache__/
 .venv/
+/docs/Design.md
+/docs/Interview.md
+/docs/Plan.md

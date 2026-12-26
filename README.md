@@ -51,8 +51,6 @@ Open http://127.0.0.1:8000. Use one process without reload. Create .env only onc
 - Local evaluation only. No authentication or production deployment. Keep the server on loopback. The single lock serializes mailbox work and UI changes. Use a small dedicated inbox.
 - Run python -m evaluation.evaluate for the 41 routing examples. An external engine consumes quota and may take several minutes. The evaluation supplies a fixture balance and fixed date, checks routing only and excludes provider failures from successes. Run python -m unittest -v for deterministic tests with mocked integrations. No credentials required.
 
-See [four diagrams](docs/Design.md), [engineering decisions](docs/Interview.md) and [delivery plan](docs/Plan.md).
-
 ## Code walkthrough
 
 | Location | Responsibility |
